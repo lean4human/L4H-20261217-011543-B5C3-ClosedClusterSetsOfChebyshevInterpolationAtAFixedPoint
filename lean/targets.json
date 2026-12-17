@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011543-B5C3-ClosedClusterSetsOfChebyshevInterpolationAtAFixedPoint",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ae6ae616c99c9554d21436fa373ee127f217003f980aeb8dc98316799b925c51",
+      "source": {
+        "revision": "0c3b58e58fc9e5ae497083ebf459244fe6a29af8",
+        "path": "README.md",
+        "sha256": "834d5e63f0634f84e6055257552c3fa4dafa7711cdf792f85612d57e781ede3d",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Corrections to two of my papers, p. 648, opening “Added in proof” paragraph. The first paragraph and theorem on p. 647 specify the evaluation point and the interpolation nodes.",
+        "prior_credit": "Erdős announced the cluster set assertion in 1943 and recalled it in his 1968 article as stated without proof. A 2026 note posted by Przemek Chojecki classifies finite cluster sets for closed targets contained in the unit interval."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every such fixed $x_0$ and every nonempty closed set $A$ in the extended real line $\\overline{\\mathbb R}=[-\\infty,+\\infty]$ with its order topology, there is a continuous $f\\colon[-1,1]\\to\\mathbb R$ such that $A$ is exactly the set of subsequential limits of $\\big((L_n f)(x_0)\\big)_{n\\ge 1}$ in $\\overline{\\mathbb R}$? The sequence uses every row in increasing order of $n$, and limits may equal $-\\infty$ or $+\\infty$.",
+          "title": "Erdős’s closed cluster set problem for Chebyshev interpolation at a fixed point",
+          "value": "The formal statement specifies the fixed evaluation point, the node set in every row and the treatment of infinite limits."
+        },
+        "zh": {
+          "statement": "对每个这样的固定点 $x_0$，以及赋予序拓扑的扩充实数轴 $\\overline{\\mathbb R}=[-\\infty,+\\infty]$ 中的每个非空闭集 $A$，是否存在连续函数 $f\\colon[-1,1]\\to\\mathbb R$，使序列 $\\big((L_n f)(x_0)\\big)_{n\\ge 1}$ 在 $\\overline{\\mathbb R}$ 中的所有子序列极限恰好组成 $A$？序列按 $n$ 递增取每一组节点对应的插值值，极限可以是 $-\\infty$ 或 $+\\infty$。",
+          "title": "Erdős 关于切比雪夫插值在固定点实现闭极限点集的问题",
+          "value": "形式化陈述明确固定取值点、每一阶的插值节点，以及无穷极限的处理方式。"
+        }
+      }
+    }
+  }
 }
